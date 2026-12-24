@@ -1,0 +1,533 @@
+{
+  "en": {
+    "fingerprint": "58be5b992ab9a1ea",
+    "concepts": [
+      {
+        "label": "Transformer",
+        "match": [
+          "Transformer"
+        ]
+      },
+      {
+        "label": "Decoder",
+        "match": [
+          "Decoder"
+        ],
+        "parent": "Transformer"
+      },
+      {
+        "label": "Pre-norm",
+        "match": [
+          "pre norm"
+        ],
+        "parent": "Transformer"
+      },
+      {
+        "label": "LayerNorm",
+        "match": [
+          "LayerNorm"
+        ],
+        "parent": "Transformer"
+      },
+      {
+        "label": "Token",
+        "match": [
+          "token"
+        ]
+      },
+      {
+        "label": "Vocabulary",
+        "match": [
+          "vocabulary"
+        ],
+        "parent": "Token"
+      },
+      {
+        "label": "Embedding",
+        "match": [
+          "embedding"
+        ]
+      },
+      {
+        "label": "Token embedding",
+        "match": [
+          "token embedding"
+        ],
+        "parent": "Embedding"
+      },
+      {
+        "label": "Positional embedding",
+        "match": [
+          "positional embedding"
+        ],
+        "parent": "Embedding"
+      },
+      {
+        "label": "Attention block",
+        "match": [
+          "attention block"
+        ],
+        "parent": "Transformer"
+      },
+      {
+        "label": "Query",
+        "match": [
+          "Query"
+        ],
+        "parent": "Attention block",
+        "capitalized": true
+      },
+      {
+        "label": "Key",
+        "match": [
+          "Key"
+        ],
+        "parent": "Attention block",
+        "capitalized": true
+      },
+      {
+        "label": "Projection",
+        "match": [
+          "projection"
+        ]
+      },
+      {
+        "label": "QKV projection",
+        "match": [
+          "QKV projection",
+          "QKV"
+        ],
+        "parent": "Projection"
+      },
+      {
+        "label": "Attention score",
+        "match": [
+          "score",
+          "score matrix"
+        ],
+        "parent": "Attention block"
+      },
+      {
+        "label": "Dot product",
+        "match": [
+          "dot product",
+          "dot"
+        ],
+        "parent": "Attention score"
+      },
+      {
+        "label": "Softmax",
+        "match": [
+          "Softmax"
+        ],
+        "parent": "Attention block"
+      },
+      {
+        "label": "Causal masking",
+        "match": [
+          "causal masking",
+          "causal",
+          "masking"
+        ],
+        "parent": "Attention block"
+      },
+      {
+        "label": "Multi-head attention",
+        "match": [
+          "Multi head Attention",
+          "Multi head"
+        ],
+        "parent": "Attention block"
+      },
+      {
+        "label": "FFN",
+        "match": [
+          "FFN"
+        ],
+        "parent": "Transformer"
+      },
+      {
+        "label": "LM head",
+        "match": [
+          "LM head",
+          "LM"
+        ],
+        "parent": "Transformer"
+      },
+      {
+        "label": "Probability",
+        "match": [
+          "probability",
+          "probabilities"
+        ],
+        "parent": "LM head"
+      },
+      {
+        "label": "Matrix multiplication",
+        "match": [
+          "matrix multiplication",
+          "matrix",
+          "matrices"
+        ]
+      },
+      {
+        "label": "GEMM",
+        "match": [
+          "GEMM"
+        ],
+        "parent": "Matrix multiplication"
+      },
+      {
+        "label": "Vector",
+        "match": [
+          "vector"
+        ]
+      },
+      {
+        "label": "Weights",
+        "match": [
+          "weights",
+          "weight matrix"
+        ]
+      },
+      {
+        "label": "Batch",
+        "match": [
+          "batch",
+          "batch size"
+        ]
+      },
+      {
+        "label": "Kernel",
+        "match": [
+          "kernel"
+        ]
+      },
+      {
+        "label": "Gradient",
+        "match": [
+          "gradient"
+        ],
+        "parent": "Training"
+      },
+      {
+        "label": "Training",
+        "match": [
+          "training"
+        ]
+      },
+      {
+        "label": "Inference",
+        "match": [
+          "inference"
+        ]
+      },
+      {
+        "label": "Prefill",
+        "match": [
+          "prefill"
+        ],
+        "parent": "Inference"
+      },
+      {
+        "label": "Decode",
+        "match": [
+          "decode"
+        ],
+        "parent": "Inference"
+      },
+      {
+        "label": "KV cache",
+        "match": [
+          "KV cache",
+          "KV"
+        ],
+        "parent": "Decode"
+      },
+      {
+        "label": "VJP",
+        "match": [
+          "VJP"
+        ],
+        "parent": "Gradient"
+      },
+      {
+        "label": "Jacobian",
+        "match": [
+          "Jacobian"
+        ],
+        "parent": "Gradient"
+      },
+      {
+        "label": "Loss",
+        "match": [
+          "loss"
+        ],
+        "parent": "Training"
+      },
+      {
+        "label": "Optimizer",
+        "match": [
+          "optimizer"
+        ],
+        "parent": "Training"
+      },
+      {
+        "label": "Context vectors",
+        "match": [
+          "context vectors"
+        ],
+        "parent": "Attention block"
+      },
+      {
+        "label": "Residual connection",
+        "match": [
+          "residual"
+        ],
+        "parent": "Transformer"
+      }
+    ]
+  },
+  "ko": {
+    "fingerprint": "3120b762ff092506",
+    "concepts": [
+      {
+        "label": "Transformer",
+        "match": [
+          "transformer"
+        ]
+      },
+      {
+        "label": "Decoder",
+        "match": [
+          "Decoder"
+        ],
+        "parent": "Transformer"
+      },
+      {
+        "label": "Pre-norm",
+        "match": [
+          "pre norm"
+        ],
+        "parent": "Transformer"
+      },
+      {
+        "label": "LayerNorm",
+        "match": [
+          "LayerNorm",
+          "norm"
+        ],
+        "parent": "Pre-norm"
+      },
+      {
+        "label": "토큰",
+        "match": [
+          "토큰",
+          "token"
+        ]
+      },
+      {
+        "label": "Embedding",
+        "match": [
+          "embedding"
+        ],
+        "parent": "Transformer"
+      },
+      {
+        "label": "Token embedding",
+        "match": [
+          "token embedding"
+        ],
+        "parent": "Embedding"
+      },
+      {
+        "label": "Positional embedding",
+        "match": [
+          "positional embedding",
+          "positional"
+        ],
+        "parent": "Embedding"
+      },
+      {
+        "label": "QKV projection",
+        "match": [
+          "QKV projection",
+          "QKV"
+        ],
+        "parent": "Transformer"
+      },
+      {
+        "label": "Query",
+        "match": [
+          "Query"
+        ],
+        "parent": "QKV projection",
+        "capitalized": true
+      },
+      {
+        "label": "Key",
+        "match": [
+          "Key"
+        ],
+        "parent": "QKV projection",
+        "capitalized": true
+      },
+      {
+        "label": "Multi-head attention",
+        "match": [
+          "Multi head attention",
+          "Multi"
+        ],
+        "parent": "Transformer"
+      },
+      {
+        "label": "Softmax",
+        "match": [
+          "Softmax"
+        ],
+        "parent": "Multi-head attention"
+      },
+      {
+        "label": "Context vector",
+        "match": [
+          "context vector"
+        ],
+        "parent": "Multi-head attention"
+      },
+      {
+        "label": "FFN",
+        "match": [
+          "FFN"
+        ],
+        "parent": "Transformer"
+      },
+      {
+        "label": "LM_Head",
+        "match": [
+          "LM_head"
+        ],
+        "parent": "Transformer"
+      },
+      {
+        "label": "Residual stream",
+        "match": [
+          "residual",
+          "residual stream",
+          "stream"
+        ],
+        "parent": "Transformer"
+      },
+      {
+        "label": "d_model",
+        "match": [
+          "d_model"
+        ],
+        "parent": "Transformer"
+      },
+      {
+        "label": "Training",
+        "match": [
+          "training",
+          "학습"
+        ]
+      },
+      {
+        "label": "Causal masking",
+        "match": [
+          "causal masking",
+          "causal",
+          "masking"
+        ],
+        "parent": "Training"
+      },
+      {
+        "label": "Gradient",
+        "match": [
+          "gradient",
+          "기울기"
+        ],
+        "parent": "Training"
+      },
+      {
+        "label": "Chain rule",
+        "match": [
+          "chain rule"
+        ],
+        "parent": "Gradient"
+      },
+      {
+        "label": "VJP",
+        "match": [
+          "VJP"
+        ],
+        "parent": "Gradient"
+      },
+      {
+        "label": "Inference",
+        "match": [
+          "inference",
+          "추론"
+        ]
+      },
+      {
+        "label": "Prefill",
+        "match": [
+          "prefill",
+          "prefill 단계"
+        ],
+        "parent": "Inference"
+      },
+      {
+        "label": "Decode",
+        "match": [
+          "decode"
+        ],
+        "parent": "Inference"
+      },
+      {
+        "label": "KV cache",
+        "match": [
+          "KV cache",
+          "KV",
+          "cache"
+        ],
+        "parent": "Decode"
+      },
+      {
+        "label": "GEMM",
+        "match": [
+          "GEMM"
+        ],
+        "parent": "커널"
+      },
+      {
+        "label": "커널",
+        "match": [
+          "커널"
+        ]
+      },
+      {
+        "label": "행렬",
+        "match": [
+          "matrix",
+          "행렬"
+        ]
+      },
+      {
+        "label": "벡터",
+        "match": [
+          "vector",
+          "벡터"
+        ]
+      },
+      {
+        "label": "가중치",
+        "match": [
+          "weight",
+          "가중치"
+        ],
+        "parent": "행렬"
+      }
+    ]
+  }
+}
