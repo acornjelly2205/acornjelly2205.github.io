@@ -1,0 +1,16 @@
+---
+import MindMap from "astro-oakmap/MindMap.astro";
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import Main from "@/components/Main.astro";
+import Footer from "@/components/Footer.astro";
+import config from "@/config";
+---
+
+<Layout title={`Map | ${config.site.title}`}>
+  <Header />
+  <Main class="app-layout" pageTitle="Map">
+    <MindMap />
+  </Main>
+  <Footer />
+</Layout>

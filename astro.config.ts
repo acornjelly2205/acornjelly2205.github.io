@@ -18,11 +18,19 @@ import {
 } from "@shikijs/transformers";
 import { transformerFileName } from "./src/utils/transformers/fileName";
 import config from "./astro-paper.config";
+import oakmap from  "astro-oakmap";
+
 
 export default defineConfig({
   site: "https://acornjelly2205.github.io",
   integrations: [
     mdx(),
+    oakmap({
+      sources: [
+        { lang: "en", dir: "src/content/projects/en", url: "/projects/" },
+        { lang: "ko", dir: "src/content/projects/ko", url: "/ko/projects/" },
+      ],
+    }),
     sitemap({
       filter: page =>
         config.features?.showArchives !== false || !page.endsWith("/archives/"),
