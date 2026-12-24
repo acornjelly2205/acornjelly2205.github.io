@@ -1,6 +1,5 @@
 {
   "en": {
-    "fingerprint": "58be5b992ab9a1ea",
     "concepts": [
       {
         "label": "Transformer",
@@ -286,10 +285,10 @@
         ],
         "parent": "Transformer"
       }
-    ]
+    ],
+    "seen": "transformer, decoder, pre norm, layernorm, token, vocabulary, embedding, token embedding, positional embedding, attention block, query, key, projection, qkv projection, qkv, score, score matrix, dot product, dot, softmax, causal masking, causal, masking, multi head attention, multi head, ffn, lm head, lm, probability, probabilitie, matrix multiplication, matrix, matrice, gemm, vector, weight, weight matrix, batch, batch size, kernel, gradient, training, inference, prefill, decode, kv cache, kv, vjp, jacobian, loss, optimizer, context vector, residual, norm, cache, layer, model, pre, output, operation, input, positional, id, representation, dimension, multi, prompt, feed, ids, retrieve, computation, acornjelly, block, convert, earlier, generate, sentence, structure, architecture, blue, multiplying, yellow, tensor, batch element, generating, parameter, prediction, activation, data, examine, intermediate, match, multiplication, output token, transformer layer, corresponding, filter, generated token, ground, parallel, predict, select, stream, acorn, cell, derivative, larger, normalization, objective, gemv>gemm, scope>score"
   },
   "ko": {
-    "fingerprint": "3120b762ff092506",
     "concepts": [
       {
         "label": "Transformer",
@@ -528,6 +527,7 @@
         ],
         "parent": "행렬"
       }
-    ]
+    ],
+    "seen": "transformer, decoder, pre norm, layernorm, norm, 토큰, token, embedding, token embedding, positional embedding, positional, qkv projection, qkv, query, key, multi head attention, multi, softmax, context vector, ffn, lm_head, residual, residual stream, stream, d_model, training, 학습, causal masking, causal, masking, gradient, 기울기, chain rule, vjp, inference, 추론, prefill, prefill 단계, decode, kv cache, kv, cache, gemm, 커널, matrix, 행렬, vector, 벡터, weight, 가중치, projection, 정보, 연산, 단어, layer, 일단, id, pre, 모델, 이때, pv, 문장, 구조, 차원, 데이터, batch, 개수, 토큰들, 근데, 길이, acornjelly, 정답, 확률, 값들, 나온, 대답, 내가, 실제, w_o, 내적, 문맥, 블럭, 질문, 크기, 노란색, 미래, 사전, 바탕, 방향, 생성, 평균, 곱셈, 동시, 만들어, 색인, 아니라, 여기까지, 저장, 함수, 확률화, activation, concat, input, 정답 토큰, 다만, 똑같이, 수도, 인풋, 입력, 중간 layer, 토큰 생성, 패턴, 포스트, 프롬프트, sequence 길이, w_q, 경사하강법, 최소화, 도토리묵, 미리, 지점, chain, d_ff, d_head, gemv>gemm, 최적화>최소화, 포스팅>포스트"
   }
 }
