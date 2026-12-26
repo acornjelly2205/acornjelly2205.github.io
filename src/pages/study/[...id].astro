@@ -5,7 +5,7 @@ import {
   type CollectionEntry,
 } from "astro:content";
 
-import Layout from "@/layouts/Layout.astro";
+import PostLayout from "@/layouts/PostLayout.astro";
 import Header from "@/components/Header.astro";
 import Main from "@/components/Main.astro";
 import Footer from "@/components/Footer.astro";
@@ -55,9 +55,10 @@ const category =
 
 ---
 
-<Layout
+<PostLayout
   title={`${entry.data.title} | ${config.site.title}`}
   description={entry.data.description}
+  pubDatetime={entry.data.pubDatetime}
 >
   <Header />
 
@@ -116,4 +117,4 @@ const category =
   </Main>
 
   <Footer />
-</Layout>
+</PostLayout>
