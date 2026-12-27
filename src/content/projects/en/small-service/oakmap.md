@@ -38,7 +38,7 @@ But I worried that sending an entire blog with lots of posts to Claude would use
 
 And since I can’t cover everyone else’s Claude API costs, I made it so users can add their own Claude API key to turn on LLM mode. First, it picks out candidate keywords, then the LLM refines them, and finally it draws the map based on the result. Without an API key, you can still use the package; it skips the LLM refinement step. You still get a map, though.
 
-I built an npm package with this structure, added a map to my own Astro blog, and published the package on npm. Now, you can add it to your own Astro blog, too! Claude Code helped me with this part as well, and it was really easy and fast. So what am I going to do for a living?
+I built an npm package with this structure, added a map to my own Astro blog, and published the [package on npm](https://www.npmjs.com/package/astro-oakmap). Now, you can add it to your own Astro blog, too! Claude Code helped me with this part as well, and it was really easy and fast. So what am I going to do for a living?
 
 Anyway! As it was, only developers with Astro blogs could use it. That wouldn’t do, since I also had ambitions to grow the service and make some money. So, with Claude Code, I made it possible to draw the map just by adding a `<script>` tag. Now, you can use it not only on Astro blogs but also on other types of sites.
 

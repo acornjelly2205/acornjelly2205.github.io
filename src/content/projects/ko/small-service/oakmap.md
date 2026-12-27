@@ -39,7 +39,7 @@ draft: false
 
 그리고 내가 Claude API 비용을 다른 사람 것까지 낼 수는 없으니 LLM 모드에 사용자의 Claude API key를 넣을 수 있게 만들었다. 일단 핵심 단어 후보를 추리고 → LLM이 정제하고 → 그 내용을 바탕으로 map을 그린다. 만약 API key가 없다면 LLM 정제 과정을 빼고 사용할 수 있다. 그래도 그래프가 나오긴 나온다. 
 
-이 구조로 npm 패키지를 만들어서 내 Astro blog에도 map 페이지를 만들어 붙이고, npm에 공개했다. 이제 다른 사람들도 Astro 블로그에 붙여서 사용할 수 있다! 이 과정에서도 Claude Code의 도움을 받았는데 아주 편하고 빨랐다. 나는 뭐 먹고 살지?
+이 구조로 npm 패키지를 만들어서 내 Astro blog에도 map 페이지를 만들어 붙이고, [npm에 공개](https://www.npmjs.com/package/astro-oakmap)했다. 이제 다른 사람들도 Astro 블로그에 붙여서 사용할 수 있다! 이 과정에서도 Claude Code의 도움을 받았는데 아주 편하고 빨랐다. 나는 뭐 먹고 살지?
 
 아무튼! 근데 Astro blog만 사용하게 놔두기에는 Astro blog를 사용하는 개발자만 사용할 것이 아닌가. 나는 이 서비스를 키워서 돈을 벌겠다는 야망도 있었기 때문에 그래서는 안 됐다. 그래서 Claude Code를 사용해서 `<script>`만 붙이면 맵이 그려지도록 만들었다. 이제 Astro blog가 아니라 다른 형식의 사이트에서도 이 기능을 사용할 수 있게 됐다.
 
