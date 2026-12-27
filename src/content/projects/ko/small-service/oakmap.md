@@ -2,7 +2,7 @@
 
 title: "Oakmap: Claude Code로 내 블로그 마인드맵 만들기"
 
-description: "Oakmap을 만든 과정"
+description: "블로그를 주제 지도로 그리기: npm 패키지에서 작은 웹 서비스까지"
 
 pubDatetime: 2026-12-27
 

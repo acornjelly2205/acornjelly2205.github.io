@@ -2,7 +2,7 @@
 
 title: "Oakmap: I Built a Mind Map for My Blog with Claude Code"
 
-description: "How I made Oakmap"
+description: "Turning a blog into a map of its topics, from an npm package to a small web service"
 
 pubDatetime: 2026-12-27
 
